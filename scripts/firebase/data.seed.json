@@ -1,0 +1,80 @@
+{
+  "movies": [
+    {
+      "id": "mv_1",
+      "title": "Avengers: Endgame",
+      "genre": "Action",
+      "duration": "181 phut",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg"
+    },
+    {
+      "id": "mv_2",
+      "title": "The Batman",
+      "genre": "Crime",
+      "duration": "176 phut",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Batman_%28film%29_poster.jpg"
+    },
+    {
+      "id": "mv_3",
+      "title": "Inside Out 2",
+      "genre": "Animation",
+      "duration": "96 phut",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f7/Inside_Out_2_poster.jpg"
+    }
+  ],
+  "theaters": [
+    {
+      "id": "th_1",
+      "name": "CGV Vincom",
+      "address": "72 Le Thanh Ton"
+    },
+    {
+      "id": "th_2",
+      "name": "Lotte Cinema",
+      "address": "469 Nguyen Huu Tho"
+    }
+  ],
+  "showtimes": [
+    {
+      "id": "st_1",
+      "movieId": "mv_1",
+      "theaterId": "th_1",
+      "theaterName": "CGV Vincom",
+      "startOffsetHours": 3,
+      "price": 90000
+    },
+    {
+      "id": "st_2",
+      "movieId": "mv_1",
+      "theaterId": "th_2",
+      "theaterName": "Lotte Cinema",
+      "startOffsetHours": 7,
+      "price": 95000
+    },
+    {
+      "id": "st_3",
+      "movieId": "mv_2",
+      "theaterId": "th_1",
+      "theaterName": "CGV Vincom",
+      "startOffsetHours": 4,
+      "price": 100000
+    },
+    {
+      "id": "st_4",
+      "movieId": "mv_2",
+      "theaterId": "th_2",
+      "theaterName": "Lotte Cinema",
+      "startOffsetHours": 8,
+      "price": 110000
+    },
+    {
+      "id": "st_5",
+      "movieId": "mv_3",
+      "theaterId": "th_1",
+      "theaterName": "CGV Vincom",
+      "startOffsetHours": 5,
+      "price": 85000
+    }
+  ]
+}
+

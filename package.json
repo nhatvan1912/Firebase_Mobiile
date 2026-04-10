@@ -1,0 +1,15 @@
+{
+  "name": "tuan10-firebase-tools",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Firebase seed/deploy helpers for Movie Ticket app",
+  "scripts": {
+    "seed:dry": "node scripts/firebase/seed-firestore.js --dry-run",
+    "seed:firestore": "node scripts/firebase/seed-firestore.js",
+    "deploy:rules": "firebase deploy --only firestore:rules,database,storage"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.4.0"
+  }
+}
+

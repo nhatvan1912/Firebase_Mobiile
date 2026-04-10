@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#E50914</color> <!-- Netflix Red -->
+    <color name="primary_variant">#B20710</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="background">#000000</color> <!-- Dark Background -->
+    <color name="surface">#121212</color>
+    <color name="on_surface">#FFFFFF</color>
+    <color name="on_surface_variant">#B3B3B3</color>
+
+    <color name="accent">#FFD700</color> <!-- Gold for stars/ratings -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="card_bg">#1E1E1E</color>
+    <color name="divider">#2C2C2C</color>
+</resources>
